@@ -1,1 +1,1 @@
-# ¡Bienvenidos a la Wiki de Agrohouse!
+# ¡Bienvenidos a la Wiki de AgroHouse!
