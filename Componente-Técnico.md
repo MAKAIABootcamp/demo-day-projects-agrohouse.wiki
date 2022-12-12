@@ -21,6 +21,8 @@ El usuario puede ver los productos que han sido registrados por otros usuarios, 
 Los usuarios tendrán acceso a los diferentes eventos creados por los campesinos, he de aclarar que tanto usuarios que no ingresaron productos como aquellos que si lo hicieron tendrán acceso a todas las funcionalidades. Estos eventos están compuestos por, nombre del evento, region de la cual provienen los productos allí expuestos, ubicación en la que se realizará el evento y la fecha de este.
 ### Creación de producto
 Esta funcionalidad solo se desbloqueara para los usuarios que han ingresado con alguno de los proveedores anteriormente mencionados, esta parte está disponible en el menú del usuario en la sección de Perfil, acá el usuario puede agregar sus productos para ser expuestos a los demás usuarios, para esto se contara con un modal con un formulario en el cual ingresará el nombre del producto, tipo de producto, region de donde proviene este, precio y una imagen.
+### Actualización y eliminación de producto
+Al crear un producto la carta que aparece en el perfil del usuario tendrá habilitado dos botones, uno para actualizar, en el que se habilitara un formulario para que la información de este sea actualizada, y otro para eliminar, cuando se de click a este botón saltará un pop up preguntándole al usuario si está seguro de realizar está acción.
 ### Actualización de la información del usuario
 Esta funcionalidad se encuentra en el menú del usuario sección de Perfil, junto con la creación de producto, para esta función se habilita un modal con un formulario en el cual el usuario puede actualizar su nombre, correo y foto de pefil.
 ### Eventos
